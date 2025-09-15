@@ -15,4 +15,4 @@ func quelconque(s string) []string {
 		liste := append(liste, mot)
 	}
 	return liste
-} //je sais qui manque pas grand chose et ça m'énerve
+} //je sais qui manque pas grand chose je crois et ça m'énerve

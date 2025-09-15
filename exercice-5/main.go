@@ -18,7 +18,8 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 		return 0
 	}
 	direction==0
-	cmp:=f(a[i-1,a[i]])
+	cmp:=f(a[i-1],a[i])
+	if 
 	if cmp>0 && direction ==1||cmp<0 && direction ==-1
 
 }
